@@ -1,0 +1,4 @@
+.logo img{transition:transform .3s}
+.logo:hover img{transform:scale(1.05)}
+li a:hover{background: rgba(255, 255, 255, 0.1); border-radius: 15px; }
+.foot-hoover a:hover{background:#fff;color:red;border-radius:6px}

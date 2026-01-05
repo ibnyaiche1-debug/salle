@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gym Shop</title>
+  <link href="bootstrap-5.0.2-dist/bootstrap-5.0.2-dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body{background:#000;display:flex;flex-direction:column;height:100vh;margin:0}
+    main{flex:1}
+    .product-card {transition: transform 0.3s ease;font-size: 0.9rem;}
+    .product-card:hover {transform: scale(1.03);}
+    .product-card img {height: 150px;object-fit:contain;}
+    h5.card-title {font-size: 1rem;}
+    .card-text {font-size: 0.85rem;} 
+  </style>
+</head>
+<body>
+
+<div id="header"></div>
+
+<main>
+  <section class="container py-4">
+    <h2 class="text-center fw-bold mt-5 text-white">🛒 Welcome To The Champions Store</h2>
+    <p class="text-center text-white mb-5">The Best Prices For Our Members</p>
+    <div class="row g-3 mt-5 mb-5">
+
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card product-card h-100">
+          <img src="image/whey-protein.png" class="card-img-top" alt="Whey Protein">
+          <div class="card-body">
+            <h5 class="card-title fw-bold">Whey Protein</h5>
+            <p class="card-text">Supports muscle recovery and growth.</p>
+            <p class="fw-bold">660DH</p>
+            <a href="#" class="btn btn-sm btn-primary w-100">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card product-card h-100">
+          <img src="image/shirt.webp" class="card-img-top" alt="Gym T-Shirt">
+          <div class="card-body">
+            <h5 class="card-title fw-bold">Gym T-Shirt</h5>
+            <p class="card-text">Breathable performance wear.</p>
+            <p class="fw-bold">200DH</p>
+            <a href="#" class="btn btn-sm btn-primary w-100">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card product-card h-100">
+          <img src="image/shaker.jpg" class="card-img-top" alt="Shaker Bottle">
+          <div class="card-body">
+            <h5 class="card-title fw-bold">Shaker Bottle</h5>
+            <p class="card-text">Leak-proof & easy to clean.</p>
+            <p class="fw-bold">100DH</p>
+            <a href="#" class="btn btn-sm btn-primary w-100">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card product-card h-100">
+          <img src="image/Gym-Gloves.webp" class="card-img-top" alt="Workout Gloves">
+          <div class="card-body">
+            <h5 class="card-title fw-bold">Workout Gloves</h5>
+            <p class="card-text">Extra grip and comfort during lifts.</p>
+            <p class="fw-bold">170DH</p>
+            <a href="#" class="btn btn-sm btn-primary w-100">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card product-card h-100">
+          <img src="image/creatine.jpg" class="card-img-top" alt="Creatine Monohydrate">
+          <div class="card-body">
+            <h5 class="card-title fw-bold">Creatine Monohydrate</h5>
+            <p class="card-text">Boosts strength and power output.</p>
+            <p class="fw-bold">300DH</p>
+            <a href="#" class="btn btn-sm btn-primary w-100">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card product-card h-100">
+          <img src="image/resistance-bands.jpg" class="card-img-top" alt="Resistance Bands">
+          <div class="card-body">
+            <h5 class="card-title fw-bold">Resistance Bands</h5>
+            <p class="card-text">Perfect for warmups and mobility work.</p>
+            <p class="fw-bold">150DH</p>
+            <a href="#" class="btn btn-sm btn-primary w-100">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card product-card h-100">
+          <img src="image/multivitamine.png" class="card-img-top" alt="Multi-vitamines">
+          <div class="card-body">
+            <h5 class="card-title fw-bold">Multi-vitamines</h5>
+            <p class="card-text">Unique blend of vitamins, minerals, amino acids and plants.</p>
+            <p class="fw-bold">180DH</p>
+            <a href="#" class="btn btn-sm btn-primary w-100">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card product-card h-100 position-relative opacity-50">
+          <img src="image/pre-workout.png" class="card-img-top" alt="Pre-Workout" style="filter: grayscale(100%);">
+          <div class="card-body">
+            <h5 class="card-title fw-bold">Pre-Workout</h5>
+            <p class="card-text">Explosive energy and focus for workouts.</p>
+            <p class="fw-bold">390DH</p>
+            <button class="btn btn-secondary w-100" disabled>Out of Stock</button>
+          </div>
+          <span class="badge bg-danger position-absolute top-0 end-0 m-2">Out of Stock</span>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card product-card h-100 position-relative opacity-50">
+          <img src="image/omega-3.jpg" class="card-img-top" alt="Omega-3" style="filter: grayscale(100%);">
+          <div class="card-body">
+            <h5 class="card-title fw-bold">Omega-3</h5>
+            <p class="card-text">Development and function of the retina, brain and nervous system.</p>
+            <p class="fw-bold">240DH</p>
+            <button class="btn btn-secondary w-100" disabled>Out of Stock</button>
+          </div>
+          <span class="badge bg-danger position-absolute top-0 end-0 m-2">Out of Stock</span>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card product-card h-100">
+          <img src="image/BCAA.webp" class="card-img-top" alt="BCAA">
+          <div class="card-body">
+            <h5 class="card-title fw-bold">BCAA</h5>
+            <p class="card-text">Muscle growth, recovery, and performance.</p>
+            <p class="fw-bold">300DH</p>
+            <a href="#" class="btn btn-sm btn-primary w-100">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card product-card h-100">
+          <img src="image/serious-mass.jpg" class="card-img-top" alt="Serious-mass">
+          <div class="card-body">
+            <h5 class="card-title fw-bold">Serious-mass</h5>
+            <p class="card-text">Increase your muscle strength and volume.</p>
+            <p class="fw-bold">600DH</p>
+            <a href="#" class="btn btn-sm btn-primary w-100">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card product-card h-100">
+          <img src="image/Straps.webp" class="card-img-top" alt="Straps">
+          <div class="card-body">
+            <h5 class="card-title fw-bold">Straps</h5>
+            <p class="card-text">Enhancing grip strength and allowing lifters to focus on the targeted muscles rather than grip fatigue.</p>
+            <p class="fw-bold">130DH</p>
+            <a href="#" class="btn btn-sm btn-primary w-100">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+      <!-- Add the rest of the cards here from your original gym shop section -->
+
+    </div>
+  </section>
+</main>
+
+<!-- Footer -->
+  <div id="footer"></div>
+
+<script src="bootstrap-5.0.2-dist/bootstrap-5.0.2-dist/js/bootstrap.bundle.min.js"></script>
+<script>
+    async function loadLayout() {
+      const header = await fetch('header.html').then(res => res.text());
+      const footer = await fetch('footer.html').then(res => res.text());
+      document.getElementById('header').innerHTML = header;
+      document.getElementById('footer').innerHTML = footer;
+    }
+    loadLayout();
+  </script>
+</body>
+</html>

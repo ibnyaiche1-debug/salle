@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gym Espace</title>
+  <link href="bootstrap-5.0.2-dist/bootstrap-5.0.2-dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body { background-color: #000; color: white; margin: 0; display: flex; flex-direction: column; min-height: 100vh; }
+    main { flex: 1; }
+    .card img { height: 230px; object-fit: cover; transition: transform 0.3s ease; }
+    .card img:hover { transform: scale(1.1); }
+
+  </style>
+</head>
+
+<body>
+  <div id="header"></div>
+
+  <main>
+
+    <!-- Hero Section -->
+    <section class="bg-black text-white py-5 text-center">
+      <div class="container">
+        <h1 class="display-4 fw-bold">Our Gym Space</h1>
+        <p class="lead text-white">High-end facilities to achieve your goals with confidence</p>
+      </div>
+    </section>
+
+    <!-- Facilities Section -->
+<section class="py-5 bg-black text-dark">
+  <div class="container">
+    <h2 class="text-center text-white mb-5 fw-bold">Our Facilities</h2>
+
+    <!-- First Row -->
+    <div class="row g-4">
+      <!-- Zone fight -->
+      <div class="col-md-4">
+        <div class="card border-0 shadow-sm h-100">
+          <img src="image/fight-zone.jpg" class="card-img-top" alt="Zone fight - Tapis, vélos, rameurs" />
+          <div class="card-body">
+            <h5 class="card-title fw-bold">Zone fight</h5>
+            <p class="card-text">Our fighting space is designed to meet the needs of all levels, whether you're a child, a beginner, an experienced athlete, or a professional.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Zone cross -->
+      <div class="col-md-4">
+        <div class="card border-0 shadow-sm h-100">
+          <img src="image/cross-zone.png" class="card-img-top" alt="Zone cross - material guidées et haltères" />
+          <div class="card-body">
+            <h5 class="card-title fw-bold">Zone cross</h5>
+            <p class="card-text">This space has a careful selection of equipment essential to this practice, including the Assault bike, the Skierg, the curved treadmill, the power sled, the kettlebells, the cross-training cage, the weightlifting platforms, etc.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- zone tenis -->
+      <div class="col-md-4">
+        <div class="card border-0 shadow-sm h-100">
+          <img src="image/tenis-zone.jpg" class="card-img-top" alt="tenis - tenis" />
+          <div class="card-body">
+            <h5 class="card-title fw-bold">zone tenis</h5>
+            <p class="card-text">Each club has different additional spaces to enrich sporting experiences, thus offering our members access to a diverse network.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Second Row (similar zones but different images/info) -->
+    <div class="row g-4 mt-5">
+      <!-- Zone Cardio -->
+      <div class="col-md-4">
+        <div class="card border-0 shadow-sm h-100">
+          <img src="image/cardio-zone.jpg" class="card-img-top" alt="Zone Cardio supplémentaire - équipements variés" />
+          <div class="card-body">
+            <h5 class="card-title fw-bold">Zone Cardio</h5>
+            <p class="card-text">A complete space with treadmills, bikes and rowers to improve your endurance.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Zone Musculation -->
+      <div class="col-md-4">
+        <div class="card border-0 shadow-sm h-100">
+          <img src="image/musc-zone.jpg" class="card-img-top" alt="Zone Musculation supplémentaire - poids libres" />
+          <div class="card-body">
+            <h5 class="card-title fw-bold">Zone Musculation</h5>
+            <p class="card-text">Guided machines, dumbbells, free weights to develop strength and power.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cours Collectifs -->
+      <div class="col-md-4">
+        <div class="card border-0 shadow-sm h-100">
+          <img src="image/cours-zone.jpg" class="card-img-top" alt="Cours Collectifs supplémentaires - séances dynamiques" />
+          <div class="card-body">
+            <h5 class="card-title fw-bold">Cours Collectifs</h5>
+            <p class="card-text">Yoga, HIIT, Zumba, Pilates — a variety of coaching sessions with qualified coaches.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Third Row -->
+    <div class="row g-4 mt-5">
+      <!-- Zone 100% Femme -->
+      <div class="col-md-4">
+        <div class="card border-0 shadow-sm h-100">
+          <img src="image/femme-zone.webp" class="card-img-top" alt="Zone 100% Femme - espace privé et confortable" />
+          <div class="card-body">
+            <h5 class="card-title fw-bold">Zone 100% Women</h5>
+            <p class="card-text">A private and comfortable space reserved exclusively for women for training in complete peace.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Piscine -->
+      <div class="col-md-4">
+        <div class="card border-0 shadow-sm h-100">
+          <img src="image/piscine-zone.jpg" class="card-img-top" alt="Piscine moderne pour natation et aquagym" />
+          <div class="card-body">
+            <h5 class="card-title fw-bold">Piscine</h5>
+            <p class="card-text">A modern pool for swimming, aquagym or simply relaxing after exercise.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cafétéria -->
+      <div class="col-md-4">
+        <div class="card border-0 shadow-sm h-100">
+          <img src="image/cafeteria-zone.jpg" class="card-img-top" alt="Cafétéria - snacks sains et boissons protéinées" />
+          <div class="card-body">
+            <h5 class="card-title fw-bold">Cafétéria</h5>
+            <p class="card-text">A friendly place with healthy snacks, protein drinks and coffees to recharge your batteries.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Fourth Row: Gym Shop Centered -->
+    <div class="row g-4 mt-5 justify-content-center">
+      <div class="col-md-4">
+        <div class="card border-0 shadow-sm h-100">
+          <img src="image/shop-zone.jpg" class="card-img-top" alt="Gym Shop - démonstrations et événements sportifs" />
+          <div class="card-body">
+            <h5 class="card-title fw-bold">Gym Shop</h5>
+            <p class="card-text">A space designed for demonstrations, competitions, or spectacular sporting events. Experience the gym in style !</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+    <!-- Highlights Section -->
+    <section class="py-5 bg-secondary text-white">
+      <div class="container text-center">
+        <h2 class="fw-semibold mb-5">Why choosing our space ?</h2>
+        <div class="row">
+          <div class="col-md-4 mb-4">
+            <i class="bi bi-star-fill fs-1 text-warning mb-3"></i>
+            <h5 class="fw-bold">Premium Quality</h5>
+            <p>Pointed equipment and a motivating environment.</p>
+          </div>
+          <div class="col-md-4 mb-4">
+            <i class="bi bi-people-fill fs-1 text-info mb-3"></i>
+            <h5 class="fw-bold">Professional Supervision</h5>
+            <p>Passionate and certified coaches to guide you effectively.</p>
+          </div>
+          <div class="col-md-4 mb-4">
+            <i class="bi bi-clock-history fs-1 text-warning mb-3"></i>
+            <h5 class="fw-bold">Flexibility</h5>
+            <p>Access 7 days a week with slots to suit all schedules.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="bg-dark text-white py-5 text-center">
+      <div class="container">
+        <h3 class="fw-bold mb-3">Ready to take action?</h3>
+        <p class="mb-4">Join our space today and transform your workout routine.</p>
+        <a href="S'abonner.html" class="btn btn-success btn-lg fw-semibold px-4">Subscribe</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <div id="footer"></div>
+
+  <script src="bootstrap-5.0.2-dist/bootstrap-5.0.2-dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    async function loadLayout() {
+      const header = await fetch('header.html').then(res => res.text());
+      const footer = await fetch('footer.html').then(res => res.text());
+      document.getElementById('header').innerHTML = header;
+      document.getElementById('footer').innerHTML = footer;
+    }
+    loadLayout();
+  </script>
+</body>
+
+</html>

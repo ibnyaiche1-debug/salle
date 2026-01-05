@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gym Recrutement</title>
+  <link href="bootstrap-5.0.2-dist/bootstrap-5.0.2-dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body { background: #000; margin: 0; }
+    .hero-section { background: url('image/recruting-bg.avif') center/cover no-repeat; height: 100vh; color: #fff; position: relative; }
+    .hero-overlay { position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.6); z-index: 1; }
+    .hero-content { position: relative; z-index: 2; }
+    .card-custom { background: linear-gradient(145deg, #1a1e21, #343a40); border: none; transition: transform 0.3s; }
+    .card-custom:hover { transform: scale(1.02); }
+    label { color: #ffc107; }
+    #formulaire { background-color: #000; }
+    .recruit-banner { width: 100%; background-color: #ffc107; overflow: hidden; height: 40px; display: flex; align-items: center; font-weight: 700; font-size: 1.1rem; color: #000;}
+    .slide-text { white-space: nowrap; padding-left: 100%; display: inline-block; animation: slide-left 10s linear infinite; }
+    @keyframes slide-left { 0% { transform: translateX(0); } 100% { transform: translateX(-100%); } }
+  </style>
+</head>
+<body>
+  <div id="header"></div>
+
+  <!-- Top sliding banner under header -->
+  <div class="recruit-banner">
+    <div class="slide-text">Nous recrutons ! Rejoignez notre équipe dès aujourd'hui.</div>
+  </div>
+
+  <main>
+    <section class="hero-section d-flex align-items-center text-center text-white">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <h1 class="display-4 fw-bold">Join Our Team</h1>
+        <p class="lead">A career full of passion, energy and self-improvement.</p>
+        <a href="#formulaire" class="btn btn-warning fw-bold mt-3">Apply now</a>
+      </div>
+    </section>
+
+    <section class="py-5 bg-black text-white">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2 class="fw-bold">Available job offers</h2>
+          <p class="text-secondary">We are looking for motivated and passionate talents to join our family.</p>
+        </div>
+        <!-- cards -->
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4">
+            <div class="card card-custom p-4">
+              <h4 class="text-warning"><span class="bi bi-person-badge me-2"></span> Sports Coach</h4>
+              <p>Coach members, develop personalized programs, inspire daily.</p>
+              <small class="text-secondary">Experience required: 2 years minimum</small>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="card card-custom p-4">
+              <h4 class="text-warning"><span class="bi bi-person-lines-fill me-2"></span> Reception and Administration</h4>
+              <p>Ensure the daily management of our center and the reception of our members.</p>
+              <small class="text-secondary">Good communication skills required</small>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="card card-custom p-4">
+              <h4 class="text-warning"><span class="bi bi-heart-pulse me-2"></span> Nutritionist</h4>
+              <p>Support our members in their diet and health goals.</p>
+              <small class="text-secondary">Diploma in dietetics preferred</small>
+            </div>
+          </div>
+          
+        </div>
+      </div>
+    </section>
+    <!-- Form -->
+    <section id="formulaire" class="py-5 text-white">
+      <div class="container">
+        <h3 class="text-center fw-bold mb-4">Application Form</h3>
+        <form class="row g-3">
+          <div class="col-md-6">
+            <label for="nom" class="form-label">Name</label>
+            <input type="text" class="form-control" id="nom" placeholder="Your name" required />
+          </div>
+          <div class="col-md-6">
+            <label for="email" class="form-label">Email</label>
+            <input type="email" class="form-control" id="email" placeholder="example@mail.com" required />
+          </div>
+          <div class="col-12">
+            <label for="poste" class="form-label">Desired position</label>
+            <input type="text" class="form-control" id="poste" placeholder="Coach, Réceptionniste..." required />
+          </div>
+          <div class="col-12">
+            <label for="message" class="form-label">Message</label>
+            <textarea class="form-control" id="message" rows="4" placeholder="Your motivation..."></textarea>
+          </div>
+          <div class="col-12">
+            <label for="cv" class="form-label">CV (PDF)</label>
+            <input class="form-control" type="file" id="cv" accept=".pdf" />
+          </div>
+          <div class="col-12 text-center mt-3">
+            <button type="submit" class="btn btn-warning fw-bold">Submit the Application</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Bottom sliding banner above footer -->
+  <div class="recruit-banner">
+    <div class="slide-text">Nous recrutons ! Rejoignez notre équipe dès aujourd'hui.</div>
+  </div>
+
+  <!-- Footer -->
+  <div id="footer"></div>
+  <script src="bootstrap-5.0.2-dist/bootstrap-5.0.2-dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    async function loadLayout() {
+      const header = await fetch('header.html').then(res => res.text());
+      const footer = await fetch('footer.html').then(res => res.text());
+      document.getElementById('header').innerHTML = header;
+      document.getElementById('footer').innerHTML = footer;
+    }
+    loadLayout();
+  </script>
+</body>
+</html>
